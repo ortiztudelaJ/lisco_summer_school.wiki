@@ -1,3 +1,7 @@
-Welcome to the lisco_sumer_school wiki!
+# Welcome to the lisco_sumer_school wiki!
 
-Test test
+*Description:*
+
+Memory is one of the key pillars which determine ourselves as human beings. It enables us to remember the past and to travel into the future.
+Similarly, predictive processes are assumed to play a crucial role not only at low-level perceptual stages but also at a higher cognitive level, operating among memory systems to project ourselves into the future and to make sense of an inherently dynamic world. To this end, the brain is assumed to exploit environmental regularities and use error feedback to learn about its surroundings and to improve future predictions. Since all these processes and fundamental computations rely on the brains plasticity and flexibility, which are both subject to age-dependent changes and decay, it is necessary to take a developmental perspective that spans from early childhood to older age in order to understand the developmental trace of the interplay between memory and prediction.
+In this module, students will acquire basic knowledge of memory systems, their neural underpinnings, the predictive brain perspective, and how these components come together within a developmental perspective. Furthermore, students will be introduced to neuroimaging methodologies (particularly functional magnetic resonance imaging fMRI) and open science practices in experimental psychology.
