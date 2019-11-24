@@ -1,4 +1,5 @@
-# Welcome to the LISCO Summer school wiki!
+# Memory and the Predictive Brain – a Developmental Perspective
+## Welcome to the LISCO Summer school wiki!
 
 **Description:**
 
